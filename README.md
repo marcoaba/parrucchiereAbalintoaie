@@ -230,11 +230,23 @@ I requisiti non funzionali definiscono attributi di qualità.
 | Include | Prenotazione - Servizio | 1:N | Una prenotazione si riferisce a un servizio specifico. |
 | Invia | Candidato - CV | 1:N | Un Candidato può inviare uno o più CV. |
 
-Inserire il diagramma E/R qui.
+
+![Schema E-R](schemaE-R.png)
 
 
 
----
+
+
+
+
+
+
+
+
+
+
+
+
 
 # 7. Struttura dell’Interfaccia (Markup)
 
