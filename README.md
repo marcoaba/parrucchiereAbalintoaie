@@ -125,6 +125,8 @@ Inserire il diagramma qui:
 
 Elencare i processi principali:
 
+//da fare piu specifici
+
 | ID Processo | Nome Processo | Descrizione |
 |------------|--------------|------------|
 | P1 | Gestione Vetrina e Servizi| Permette la visualizzazione dei servizi e delle info del salone. |
